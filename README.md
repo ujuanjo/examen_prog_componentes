@@ -5,7 +5,14 @@
     - Link del repositorio: https://github.com/ujuanjo/examen_prog_componentes
     - Link de despliegue: https://examenreact-progcomponentes.netlify.app/
 
-# En la confección de este proyecto se utilizaron las siguientes tecnologías
+# Lenguajes de programación utilizados:
+    
+    - JavaScript
+    - JavaScript Syntax Extension
+    - HTML
+    - CSS
+
+# En la confección de este proyecto se utilizaron las siguientes tecnologías:
     
     - React 19 + Vite
     - React Simple Validator
@@ -15,7 +22,7 @@
     - Github
     - Netlify
 
-# Para la conversión a Android se utilizaron las siguientes tecnologías
+# Para la conversión a Android se utilizaron las siguientes tecnologías:
 
     - Cordova 
     - Android Studio (APK)
