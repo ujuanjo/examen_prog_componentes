@@ -3,7 +3,7 @@
     - Autor: Juan José Ulloa
     - Versión: 1.0
     - Link del repositorio: https://github.com/ujuanjo/examen_prog_componentes
-    - Link de despliegue:
+    - Link de despliegue: https://examenreact-progcomponentes.netlify.app/ejercicio1
 
 # En la confección de este proyecto se utilizaron las siguientes tecnologías
     
