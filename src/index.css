@@ -1,0 +1,38 @@
+:root {
+  --bs-primary: #00b16a;
+  --bs-primary-rgb: 0, 177, 106;
+}
+
+body {
+  background-color: #ffffff;
+}
+
+
+.navbar {
+  background-color: #00b16a !important;
+}
+
+.navbar .nav-link {
+  color: #ffffff !important;
+  border-radius: 6px;
+  padding: 0.4rem 0.9rem !important;
+}
+
+.navbar .nav-link.active {
+  background-color: #007346 !important;
+}
+
+
+.bg-primary {
+  background-color: #00b16a !important;
+}
+
+.btn-primary {
+  background-color: #00b16a !important;
+  border-color: #00b16a !important;
+}
+
+.btn-primary:hover {
+  background-color: #007346 !important;
+  border-color: #007346 !important;
+}
