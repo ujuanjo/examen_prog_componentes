@@ -2,7 +2,7 @@
     
     - Autor: Juan José Ulloa
     - Versión: 1.0
-    - Link del repositorio: 
+    - Link del repositorio: https://github.com/ujuanjo/examen_prog_componentes
     - Link de despliegue:
 
 # En la confección de este proyecto se utilizaron las siguientes tecnologías
